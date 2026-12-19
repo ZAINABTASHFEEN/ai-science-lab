@@ -1,0 +1,6 @@
+{
+  "name": "AI LabX – Smart Virtual Science Laboratory",
+  "description": "Interactive virtual physics, chemistry, and biology laboratory with real-time simulations, AI lab assistant, experiment reports, and adaptive quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

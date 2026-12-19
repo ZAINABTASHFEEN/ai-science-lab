@@ -1,0 +1,6 @@
+{
+  "name": "AI LabX – Smart Virtual Science Laboratory",
+  "description": "Bilingual English & Urdu interactive virtual Physics, Chemistry, and Biology laboratory with real-time simulations, curated YouTube lectures, Groq AI Lab Assistant, automated PDF reports, and adaptive quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
